@@ -12,3 +12,19 @@ Resync with site:
 
 1)Button shows Delete unique permissions
 2)Clicking Delete unique permissions reconnects the List to the Site's permission inheritance.
+
+
+Once we Break Permissions we will get two buttons
+1)Delete custom Permissions
+2)Grant permissions
+
+USing grant permission we can grant acess to users in that we will have different types
+1)Full Control
+2)Design
+3)Edit
+4)Contribute
+5)Read
+6)Restricted View
+
+1)Full Control:
+      Can do essentially everything, including changing list settings and permissions. Usually for owners/admins.
