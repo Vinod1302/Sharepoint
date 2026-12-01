@@ -28,3 +28,5 @@ USing grant permission we can grant acess to users in that we will have differen
 
 1)Full Control:
       Can do essentially everything, including changing list settings and permissions. Usually for owners/admins.
+2)Design:
+      Can view/add/update/delete/approve/customize content and make design/configuration changes. More power than a normal contributor.
