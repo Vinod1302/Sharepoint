@@ -38,3 +38,5 @@ USing grant permission we can grant acess to users in that we will have differen
       Can view pages/items and open or download documents, but cannot modify the content.
 6) Restricted View:
       A more restricted viewing permission. It's intended for scenarios where viewing capabilities need to be limited compared with normal Read access.
+
+And if you want to resync again with site permissions we ned to click button ""Delete custom Permissions""
