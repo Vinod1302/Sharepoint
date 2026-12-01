@@ -1,0 +1,7 @@
+1)Open your SharePoint List.
+2)Select ⚙️ Settings.
+3)Select List settings.
+4)Under Permissions and Management, select Permissions for this list.
+5)At the top, you should see that the List is currently inheriting permissions from its parent site.
+6)Select Stop Inheriting Permissions.
+7)Confirm OK.
