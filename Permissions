@@ -5,3 +5,10 @@
 5)At the top, you should see that the List is currently inheriting permissions from its parent site.
 6)Select Stop Inheriting Permissions.
 7)Confirm OK.
+
+
+
+Resync with site:
+
+1)Button shows Delete unique permissions
+2)Clicking Delete unique permissions reconnects the List to the Site's permission inheritance.
