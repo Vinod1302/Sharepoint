@@ -30,3 +30,11 @@ USing grant permission we can grant acess to users in that we will have differen
       Can do essentially everything, including changing list settings and permissions. Usually for owners/admins.
 2)Design:
       Can view/add/update/delete/approve/customize content and make design/configuration changes. More power than a normal contributor.
+3)Edit:
+      Can add, edit, and delete list items, and also manage lists. This is the typical default level for a Team Site's Members group.
+4)Contribute:
+      Can view, add, update, and delete list items/documents, but doesn't have the broader list-management capability of Edit.
+5)Read: 
+      Can view pages/items and open or download documents, but cannot modify the content.
+6) Restricted View:
+      A more restricted viewing permission. It's intended for scenarios where viewing capabilities need to be limited compared with normal Read access.
